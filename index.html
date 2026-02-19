@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadan Calendar 2026 - Munara</title>
+    <!-- Google Font for Nastaliq Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-green: #064e3b;
+            --light-green: #0a7c5e;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            background-color: #e8efe8;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .calendar-card {
+            width: 100%;
+            max-width: 600px;
+            background: var(--white);
+            border: 4px double var(--gold);
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        /* Decorative Image - Khajoor/Dates */
+        .top-decor {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1584444262846-e2716db1294b?auto=format&fit=crop&q=80&w=800');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            text-shadow: 2px 2px 4px black;
+        }
+
+        .khajoor-png {
+            position: absolute;
+            top: 130px;
+            right: 10px;
+            width: 80px;
+            z-index: 10;
+        }
+
+        .header-title h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .header-title p {
+            margin: 0;
+            font-size: 18px;
+            color: white;
+        }
+
+        /* Duas Section */
+        .duas-container {
+            padding: 15px;
+            background: #fdf8e6;
+            border-bottom: 2px solid var(--gold);
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .dua-box {
+            flex: 1;
+            min-width: 250px;
+            margin: 10px;
+            padding: 10px;
+            border: 1px dashed var(--dark-green);
+            border-radius: 10px;
+        }
+
+        .dua-title {
+            color: var(--dark-green);
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .dua-text {
+            font-size: 14px;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Table Design */
+        .table-wrapper {
+            padding: 10px;
+            background: #fff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: var(--dark-green);
+            color: var(--gold);
+            padding: 12px 5px;
+            border: 1px solid var(--gold);
+        }
+
+        td {
+            padding: 8px 5px;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        .sehri-cell { color: #c62828; }
+        .iftar-cell { color: #2e7d32; }
+
+        .note-bar {
+            background: #fff3cd;
+            color: #856404;
+            padding: 10px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .footer {
+            background: var(--dark-green);
+            color: var(--gold);
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            border-top: 3px solid var(--gold);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 500px) {
+            .header-title h1 { font-size: 24px; }
+            th, td { font-size: 12px; padding: 5px 2px; }
+            .dua-text { font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="calendar-card">
+    <!-- PNG Image of Dates (Placeholder URL - You can replace with your own PNG) -->
+    <img src="https://png.pngtree.com/png-clipart/20221028/original/pngtree-ajwa-date-png-image_8741239.png" alt="Khajoor" class="khajoor-png">
+
+    <div class="top-decor">
+        <div class="header-title">
+            <h1>رمضان المبارک 2026</h1>
+            <p>منارہ (چکوال) کیلئے دائمی نقشہ</p>
+        </div>
+    </div>
+
+    <!-- Duas Section -->
+    <div class="duas-container">
+        <div class="dua-box">
+            <div class="dua-title">سحری کی دعا</div>
+            <div class="dua-text">وَبِصَوْمِ غَدٍ نَّوَيْتُ مِنْ شَهْرِ رَمَضَانَ</div>
+        </div>
+        <div class="dua-box">
+            <div class="dua-title">افطاری کی دعا</div>
+            <div class="dua-text">اَللّٰهُمَّ اِنِّی لَکَ صُمْتُ وَبِکَ اٰمَنْتُ وَعَلَيْکَ تَوَکَّلْتُ وَعَلٰی رِزْقِکَ اَفْطَرْتُ</div>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>رمضان</th>
+                    <th>تاریخ</th>
+                    <th>دن</th>
+                    <th>سحری</th>
+                    <th>افطاری</th>
+                </tr>
+            </thead>
+            <tbody id="ramadan-table">
+                <!-- Data will be auto-generated here -->
+            </tbody>
+        </table>
+    </div>
+
+    <div class="note-bar">
+        نوٹ: اذانِ فجر کا وقت انتہائی سحری کے وقت سے 2 منٹ بعد ہے۔
+    </div>
+
+    <div class="footer">
+        Design by Awais Haider Munara +923342002756
+    </div>
+</div>
+
+<script>
+    const ramadanData = [
+        {r: 1, d: "19 فروری", day: "جمعرات", s: "5:24", i: "6:01"},
+        {r: 2, d: "20 فروری", day: "جمعہ", s: "5:23", i: "6:02"},
+        {r: 3, d: "21 فروری", day: "ہفتہ", s: "5:23", i: "6:03"},
+        {r: 4, d: "22 فروری", day: "اتوار", s: "5:22", i: "6:04"},
+        {r: 5, d: "23 فروری", day: "سوموار", s: "5:21", i: "6:05"},
+        {r: 6, d: "24 فروری", day: "منگل", s: "5:20", i: "6:06"},
+        {r: 7, d: "25 فروری", day: "بدھ", s: "5:19", i: "6:06"},
+        {r: 8, d: "26 فروری", day: "جمعرات", s: "5:17", i: "6:07"},
+        {r: 9, d: "27 فروری", day: "جمعہ", s: "5:16", i: "6:08"},
+        {r: 10, d: "28 فروری", day: "ہفتہ", s: "5:15", i: "6:09"},
+        {r: 11, d: "1 مارچ", day: "اتوار", s: "5:14", i: "6:10"},
+        {r: 12, d: "2 مارچ", day: "سوموار", s: "5:13", i: "6:11"},
+        {r: 13, d: "3 مارچ", day: "منگل", s: "5:12", i: "6:12"},
+        {r: 14, d: "4 مارچ", day: "بدھ", s: "5:11", i: "6:12"},
+        {r: 15, d: "5 مارچ", day: "جمعرات", s: "5:10", i: "6:13"},
+        {r: 16, d: "6 مارچ", day: "جمعہ", s: "5:08", i: "6:14"},
+        {r: 17, d: "7 مارچ", day: "ہفتہ", s: "5:07", i: "6:15"},
+        {r: 18, d: "8 مارچ", day: "اتوار", s: "5:06", i: "6:16"},
+        {r: 19, d: "9 مارچ", day: "سوموار", s: "5:04", i: "6:17"},
+        {r: 20, d: "10 مارچ", day: "منگل", s: "5:03", i: "6:17"},
+        {r: 21, d: "11 مارچ", day: "بدھ", s: "5:02", i: "6:18"},
+        {r: 22, d: "12 مارچ", day: "جمعرات", s: "5:01", i: "6:19"},
+        {r: 23, d: "13 مارچ", day: "جمعہ", s: "5:00", i: "6:19"},
+        {r: 24, d: "14 مارچ", day: "ہفتہ", s: "4:58", i: "6:20"},
+        {r: 25, d: "15 مارچ", day: "اتوار", s: "4:57", i: "6:21"},
+        {r: 26, d: "16 مارچ", day: "سوموار", s: "4:55", i: "6:21"},
+        {r: 27, d: "17 مارچ", day: "منگل", s: "4:54", i: "6:22"},
+        {r: 28, d: "18 مارچ", day: "بدھ", s: "4:52", i: "6:23"},
+        {r: 29, d: "19 مارچ", day: "جمعرات", s: "4:51", i: "6:24"},
+        {r: 30, d: "20 مارچ", day: "جمعہ", s: "4:50", i: "6:25"}
+    ];
+
+    const tableBody = document.getElementById('ramadan-table');
+    ramadanData.forEach(row => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+            <td style="background:#eef">${row.r}</td>
+            <td>${row.d}</td>
+            <td>${row.day}</td>
+            <td class="sehri-cell">${row.s}</td>
+            <td class="iftar-cell">${row.i}</td>
+        `;
+        tableBody.appendChild(tr);
+    });
+</script>
+
+</body>
+</html>
